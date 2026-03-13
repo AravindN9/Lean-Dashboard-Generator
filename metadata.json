@@ -1,0 +1,5 @@
+{
+  "name": "Lean Dashboard Generator",
+  "description": "Generate Looker Studio dashboards from retail CSV data using Google Sheets.",
+  "requestFramePermissions": []
+}
